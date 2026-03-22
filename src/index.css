@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@plugin "tailwindcss-animate";
+
+:root {
+  background-color: #0e0e10;
+  color: #e2e8f0;
+  font-family: "Inter", system-ui, sans-serif;
+}
